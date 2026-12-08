@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cantina da Coude</title>
+  <style>
+    body { font-family: sans-serif; background: #1e1e2e; color: #eee; padding: 24px; font-size: 22px; }
+    button, input { font-size: 20px; margin: 4px; }
+    .destaque { color: #f9e2af; font-weight: bold; }
+    .erro { color: #f38ba8; }
+    .feita { text-decoration: line-through; opacity: 0.5; }
+    section { border-top: 1px solid #555; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <h1 id="titulo">Cantina da Coude</h1>
+  <button id="mostrar">Mostrar cardápio</button>
+  <div id="filtros">
+    <button data-categoria="todos">Todos</button>
+    <button data-categoria="salgado">Salgados</button>
+    <button data-categoria="doce">Doces</button>
+    <button data-categoria="bebida">Bebidas</button>
+  </div>
+  <ul id="lista"></ul>
+
+  <section>
+    <h2>Seu nome</h2>
+    <input id="campo-nome" placeholder="Digite seu nome">
+    <p id="saudacao"></p>
+    <p id="contador">0 caracteres</p>
+  </section>
+
+  <section>
+    <h2>Novo item no cardápio</h2>
+    <form id="form-item">
+      <input id="novo-nome" placeholder="Nome">
+      <input id="novo-preco" placeholder="Preço">
+      <button>Adicionar ao cardápio</button>
+    </form>
+    <p id="erro" class="erro"></p>
+  </section>
+
+  <section>
+    <h2>Carrinho</h2>
+    <ul id="carrinho"></ul>
+    <p id="total">Total: R$ 0</p>
+  </section>
+
+  <!-- Rodada 1 -->
+  <section>
+    <button id="curtir">Curtir</button>
+    <button id="zerar">Zerar</button>
+    <p id="curtidas">0 curtidas</p>
+    <input id="recado" placeholder="Deixe um recado">
+    <p id="previa"></p>
+    <p id="limite">0/50</p>
+  </section>
+
+  <!-- Rodada 2 -->
+  <section>
+    <h2>Tarefas</h2>
+    <form id="form-tarefa">
+      <input id="nova-tarefa" placeholder="Nova tarefa">
+      <button>Adicionar</button>
+    </form>
+    <p id="erro-tarefa" class="erro"></p>
+    <ul id="tarefas"></ul>
+    <p id="placar">0 de 0 feitas</p>
+  </section>
+
+  <script src="exemplos.js"></script>
+</body>
+</html>

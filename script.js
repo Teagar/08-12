@@ -12,6 +12,10 @@ const lista = document.getElementById('lista');
 const botaoMostrar = document.getElementById('mostrar');
 const botoesFiltro = document.querySelectorAll('#filtros button');
 
+const campoNome = document.getElementById('campo-nome');
+const saudacao = document.getElementById('saudacao');
+const contador = document.getElementById('contador');
+
 // FUNÇÕES
 function mostrarCantina(itens) {
   lista.textContent = ''; // LIMPA A LISTA
@@ -42,6 +46,10 @@ botoesFiltro[2].addEventListener('click', () => {
 })
 
 
+campoNome.addEventListener('input', () => {
+  saudacao.textContent = `Olá, ${campoNome.value}!`
+  contador.textContent = `${campoNome.value.length} letras`
+});
 
 
 

@@ -10,6 +10,7 @@ const cantina = [
 // ELEMENTOS DA PÁGINA
 const lista = document.getElementById('lista');
 const botaoMostrar = document.getElementById('mostrar');
+const botoesFiltro = document.querySelectorAll('#filtros button');
 
 // FUNÇÕES
 function mostrarCantina(itens) {
@@ -32,7 +33,13 @@ botaoMostrar.addEventListener('click', () => {
 });
 
 
+botoesFiltro[1].addEventListener('click', () => {
+  mostrarCantina(cantina.filter((item) => item.categoria == 'salgado'))
+})
 
+botoesFiltro[2].addEventListener('click', () => {
+  mostrarCantina(cantina.filter((item) => item.categoria == 'doce'))
+}
 
 
 

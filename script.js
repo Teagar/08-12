@@ -39,7 +39,7 @@ botoesFiltro[1].addEventListener('click', () => {
 
 botoesFiltro[2].addEventListener('click', () => {
   mostrarCantina(cantina.filter((item) => item.categoria == 'doce'))
-}
+})
 
 
 

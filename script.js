@@ -7,6 +7,8 @@ const cantina = [
   { nome: "Pastel",        preco: 9, categoria: "salgado" },
 ];
 
+let curtidas = 0;
+
 // ELEMENTOS DA PÁGINA
 const lista = document.getElementById('lista');
 const botaoMostrar = document.getElementById('mostrar');
@@ -15,6 +17,10 @@ const botoesFiltro = document.querySelectorAll('#filtros button');
 const campoNome = document.getElementById('campo-nome');
 const saudacao = document.getElementById('saudacao');
 const contador = document.getElementById('contador');
+
+const botaoCurtir = document.getElementById('curtir');
+const botaoZerar = document.getElementById('zerar');
+const textoCurtidas = document.getElementById('curtidas');
 
 // FUNÇÕES
 function mostrarCantina(itens) {
@@ -52,6 +58,24 @@ campoNome.addEventListener('input', () => {
 });
 
 
+botaoCurtir.addEventListener('click', () => {
+  curtidas += 1;
+  textoCurtidas.textContent = `${curtidas} curtidas`;
+
+  if (curtidas >= 10) {
+    textoCurtidas.classList.add('destaque');
+  }
+})
+
+botaoZerar.addEventListener('click', () => {
+  curtidas = 0;
+  textoCurtidas.textContent = `${curtidas} curtidas`;
+  textoCurtidas.classList.remove('destaque');
+})
+
+// Cada clique no Curtir soma 1 e mostra no #curtidas: 3 curtidas
+// O Zerar volta para '0 curtidas'
+// A partir de 10 curtidas, o #curtidas ganha a classe destaque. Zerou, perde.
 
 
 
